@@ -1,0 +1,19 @@
+{
+  "name": "hanzi-trainer",
+  "version": "1.0.0",
+  "description": "Personal spaced-repetition app for the 1,000 most frequent Chinese characters",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node scripts/build-single.mjs",
+    "build:data": "node scripts/build-data.mjs",
+    "test": "node test/logic.test.mjs",
+    "test:fsrs": "npx --yes tsx test/fsrs.test.ts",
+    "start:lan": "node server.js --lan",
+    "build:icons": "node scripts/make-icons.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
